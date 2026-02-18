@@ -1,0 +1,16 @@
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMw3h6mW8ZoRtj68LT-BgiGRKs0n2ZGGSLnA&s);
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.tow{
+    background-color: black;
+    color: aliceblue;
+}
+
+.four{
+    background-color:black ;
+    color: aliceblue;
+}
